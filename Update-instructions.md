@@ -5,7 +5,7 @@ Suppose you have downloaded a newer version of a-tint and want to replace your o
 * Start polymake
 * Type: obliterate_extension("[your a-tint directory]");
 * Remove your old a-tint directory (except if you have stored any personal data in it :-) )
-* Install a-tint as described under [[Installation]] (and yes, that means everything in the extension has to be compiled again)
+* Install a-tint as described under [Installation](Installation) (and yes, that means everything in the extension has to be compiled again)
 
 There is potentially faster version, that will also work in most cases:
 * Replace your old a-tint directory with the new one
