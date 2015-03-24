@@ -4,8 +4,8 @@ For a basic course in polymake and/or perl, see the corresponding documentation 
 
 ### Getting started 
 
-* [[manual_examples|Examples of common operations]]
-* [[manual_fans|Creating a tropical variety from scratch]]
+* [Examples of common operations](manual_examples)
+* [Creating a tropical variety from scratch](manual_fans)
 
 ### Basic stuff 
 
