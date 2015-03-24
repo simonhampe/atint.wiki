@@ -1,5 +1,3 @@
-## Feature list
-
 * Creating weighted polyhedral fans/complexes 
 * Basic operations on weighted polyhedral complexes: Cartesian product, k-skeleton, affine transformations, computing lattice normals, balancing
 * Visualization: Display varieties including weight labels and (optional) coordinate labels
