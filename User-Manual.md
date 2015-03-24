@@ -1,5 +1,3 @@
-## User Manual 
-
 For a basic course in polymake and/or perl, see the corresponding documentation on the [polymake page](http://polymake.mathematik.tu-darmstadt.de/doku.php/documentation).
 
 **The following manual pages all assume you are working in the application "atint", i.e. you either started polymake with "polymake -Aatint" or you switched via the polymake shell command 'application "atint";' Alternatively, you can also put an 'atint::' in front of all commands and types.**
