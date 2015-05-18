@@ -4,7 +4,7 @@ For a basic course in polymake and/or perl, see the corresponding documentation 
 
 ## Getting started
 
-* [[Coordinates|Coordinates - which ones, how many, when... ]]
+* [[Coordinates|Coordinates: which ones, how many, when... ]]
 * [[Cycle_creation|Creating a tropical cycle from scratch]]
 * [[Examples|Some examples of common operations]]
 
