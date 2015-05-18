@@ -7,17 +7,16 @@ Assuming you have successfully installed polymake, proceed as follows:
 
 ### Obtaining a-tint
 
-* Go to the downloads link in the navigation bar to your left and download either the current release (release names are always "atint-(date)-(time).tar.gz" and unpack it somewhere (e.g. /home/hampe/) or you can also download the current repository, i.e. the most recent version of a-tint. This is more up to date, but you also risk that I might have forgotten to remove some erroneous testcode before committing, so a-tint won't compile properly... ;-) In this case the zip file will contain a directory with some weird long name like "repos09-r-...". You might want to rename that directory to something more catchy, e.g. "atint"
+* Go to the [main page](https://github.com/simonhampe/atint) of the repository and make sure you have selected the master branch (That should, by default, be the case). On the right hand side, there is a button saying "Download zip". Click it. You should now be downloading a zip file called "atint-master.zip" or something similar. 
+* Extract the zip file to whereever you like. If you want, you can rename the newly created "atint-master" directory to something snappier, e.g. "atint".
 
 ### Importing a-tint
 
 * Start polymake
-* Type 'import_extension("[directory of the extension]");' and hit Enter. In our example case, the precise command would be 'import_extension("/home/hampe/atint/");'
-* Wait. Polymake now compiles  some parts of the extension. 
-* Type 'application "atint";' and hit Enter.
-* Wait. Now polymake compiles most of a-tint and that might take a while.
+* Type 'import_extension("[directory of the extension]");' and hit Enter. 
+* Wait. Polymake now compiles the extension and that might take a while.
 * That's it.
 
 ### Starting a-tint
 
-You can start polymake directly in a-tint by typing 'polymake -Aatint' in your console.
+a-tint is part of polymake's application tropical. You can start polymake directly in tropical by typing 'polymake -Atropical' in your console.
