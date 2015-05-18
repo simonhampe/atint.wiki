@@ -1,3 +1,5 @@
+## Coordinates: which ones, how many, when...
+
 The different types of coordinates used in polymake can be pretty confusing. This section explains, what kind of coordinates are used in a-tint and what terminology is applied to them.
 
 ### Rule 1: Everything is tropically homogenous
