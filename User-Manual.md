@@ -19,7 +19,7 @@ For a basic course in polymake and/or perl, see the corresponding documentation 
 * [[How to define a function: The SEPARATED_ properties|Separated]]
 * [[Morphisms]]
 * [[Rational functions]]
-* [[Pull-backs]]
+* [[Arithmetics with morphisms and functions|Function_arithmetic]]
 
 ## Intersection theory
 
