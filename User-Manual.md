@@ -2,6 +2,8 @@ For a basic course in polymake and/or perl, see the corresponding documentation 
 
 **The following all assume you work in appliction 'tropical'. That means you either started polymake with 'polymake -Atropical' or switched there via 'application "tropical";' Alternatively you can prefix all commands and data types with 'tropical::', but that's usually not very convenient.**
 
+Also note that these are all rather short overviews over various functionalities. For detailed descriptions and a complete list of all functions you should look at the documentation provided with the extension.
+
 ## Getting started
 
 * [[Coordinates: which ones, how many, when... |Coordinates]]
