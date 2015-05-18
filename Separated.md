@@ -12,7 +12,7 @@ A picture of this curve looks like this:
 
 
 Now if we want to define a piecewise linear function on this curve, we might want to do so by giving values on the vertices and rays. However, the two rays pointing upwards in the picture are only one ray in the corresponding fan (namely [0,0,0,1]), so if we define the values on VERTICES, we cannot give these rays different values. This is resolved by the properties SEPARATED_VERTICES, SEPARATED_MAXIMAL_POLYTOPES,SEPARATED_CODIMENSION_ONE_POLYTOPES:
-* CMPLX_VERTICES is a list of the vertices/rays of the complex, where a directional ray might appear several times for each "component" in which is appears. The precise definition of these components is given below.
+* SEPARATED_VERTICES is a list of the vertices/rays of the complex, where a directional ray might appear several times for each "component" in which is appears. The precise definition of these components is given below.
 ```
 print $curve->SEPARATED_VERTICES;
 1 0 0 0
