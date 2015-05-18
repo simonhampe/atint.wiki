@@ -56,7 +56,7 @@ The command boundingBox tells us, what a "good" bounding box for a given polyhed
 ```
 compose(
      $l->BB_VISUAL(WeightLabels=>"hidden",VertexStyle=>"hidden",BoundingMode=>"absolute",BoundingBox=>$div->bounding_box(1)),
-     $div->BB_VISUAL(WeightLabels=>"hidden",VertexStyle=>"hidden",EdgeColor=>"red"));
+     $div->BB_VISUAL(WeightLabels=>"hidden",VertexStyle=>"hidden",EdgeColor=>"red", BoundingMode=>"absolute",BoundingBox=>$div->bounding_box(1)));
 ```
 Alternatively, we could simply specify an explicit bounding box to make the surface look more symmetric:
 ```
