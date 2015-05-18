@@ -8,3 +8,31 @@ For a basic course in polymake and/or perl, see the corresponding documentation 
 * [[Creating a tropical cycle from scratch|Cycle_creation]]
 * [[Some examples of common operations|Examples]]
 
+## Basic stuff 
+
+* [[Creation functions for commonly used tropical cycles|Creation_common]]
+* [[Operations on tropical varieties|Operations]]
+* [[Local computations]]
+
+## Morphisms and rational functions
+
+* [[How to define a function: The SEPARATED_ properties|Separated]]
+* [[Morphisms]]
+* [[Rational functions]]
+* [[Pull-backs]]
+
+## Intersection theory
+
+* [[Computing divisors of rational functions|Divisor]]
+* [[Intersection products]]
+
+## Moduli
+
+* [[Abstract rational curves|Rational curves]]
+* [[Moduli spaces of rational curves and stable maps|Moduli_rational]]
+* [[Counting lines in a cubic surface|Cubic_lines]]
+
+## Visualization
+
+* [[Visualization]]
+
