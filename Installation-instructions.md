@@ -1,9 +1,7 @@
 ## How to install the polymake extension a-tint 
 
-First, you'll need polymake installed on your computer, I recommend having the latest version. Older versions may or may not work with a-tint.
+First, you'll need polymake installed on your computer, I recommend using the [perpetual beta](http://polymake.org/doku.php/perpetualbeta). Older versions may or may not work with a-tint.
 For instructions and downloads see [this page](http://polymake.mathematik.tu-darmstadt.de/doku.php/download/start).
-
-** Note: ** As of polymake 2.14, cdd has been included as a bundle and thus a-tint needs to require it in its .ext file. This makes it essentially incompatible with older polymake versions. If you have an older version of polymake, either use the "-before-polymake-214" release in the Downloads tab, comment out the "REQUIRE bundled:cdd" lines in the polymake.ext file or update to a newer polymake version (recommended).
 
 Assuming you have successfully installed polymake, proceed as follows:
 
