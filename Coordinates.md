@@ -21,4 +21,51 @@ It can be a bit tedious to write down everything in tropical homogeneous coordin
 
 #### thomog
 
-d
+This function converts affine coordinates into tropical homogeneous coordinates. The full signature reads
+
+`thomog(matrix, chart = 0, has_leading_coordinate=1)`
+
+where
+* matrix is a matrix of rational numbers
+* chart is an Int, telling polymake, in what way R^(n-1) is identified with R^n mod (1,...,1): The coordinate indexed by chart is shifted to zero, then forgotten. thomog will insert a zero column at this position (not counting the leading coordinate). This is optional and 0 by default.
+* has_leading_coordinate is a bool. It tells polymake, if the matrix has a leading 1/0 -column. This is optional and true by default.
+
+Some examples:
+
+```
+print thomog([[1,0,0],[1,1,2],[0,-1,2]]);
+1 0 0 0
+1 0 1 2
+0 0 -1 2
+print thomog([[1,0,0],[1,1,2],[0,-1,2]],1);
+1 0 0 0
+1 1 0 2
+0 -1 0 2
+print thomog([[1,0,0],[1,1,2],[0,-1,2]],0,0);
+0 1 0 0
+0 1 1 2
+0 0 -1 2
+```
+
+#### tdehomog
+
+The inverse operation of thomog. Replaces homogeneous by affine coordinates by shifting a selected coordinate to 0 and forgetting it. The signature is the same:
+
+`tdehomog(matrix, chart = 0, has_leading_coordinate=1)`
+
+Some examples:
+
+```
+print tdehomog([[1,0,0,1],[1,1,2,3],[0,-1,2,0]]);
+1 0 1
+1 1 2
+0 3 1
+print tdehomog([[1,0,0,1],[1,1,2,3],[0,-1,2,0]],1);
+1 0 1
+1 -1 1
+0 -3 -2
+print tdehomog([[1,0,0,1],[1,1,2,3],[0,-1,2,0]],0,0);
+-1 -1 0
+0 1 2
+-1 2 0
+```
