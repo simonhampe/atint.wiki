@@ -27,7 +27,7 @@ Just as for morphisms, one can define values and slopes on SEPARATED_VERTICES an
 
 As an example, we take again the curve from [[this discussion|Separated]] and define the function that is 0 on the bounded edge and has slope 1 on all outgoing rays.
 ```
-$curve = new Cycle<Min>(RAYS=>thomog([[1,0,0],[1,1,0],[0,0,1],[0,-1,-1],[0,1,-1]]),
+$curve = new Cycle<Min>(VERTICES=>thomog([[1,0,0],[1,1,0],[0,0,1],[0,-1,-1],[0,1,-1]]),
          MAXIMAL_POLYTOPES=>[[0,1],[0,2],[0,3],[1,2],[1,4]],
          WEIGHTS=>[1,1,1,1,1]);
 print $curve->SEPARATED_VERTICES;
