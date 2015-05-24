@@ -2,7 +2,7 @@
 
 A complex is uniquely described by its vertices and cells, but for specifying functions on a complex, the description is not really useful. Consider for example the following curve:
 ```
-$curve = new Cycle<Min>(RAYS=>thomog([[1,0,0],[1,1,0],[0,0,1],[0,-1,-1],[0,1,-1]]),
+$curve = new Cycle<Min>(VERTICES=>thomog([[1,0,0],[1,1,0],[0,0,1],[0,-1,-1],[0,1,-1]]),
          MAXIMAL_POLYTOPES=>[[0,1],[0,2],[0,3],[1,2],[1,4]],
          WEIGHTS=>[1,1,1,1,1]);
 ```
