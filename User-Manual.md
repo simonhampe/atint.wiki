@@ -6,6 +6,8 @@ Also note that these are all rather short overviews over various functionalities
 
 ## Getting started
 
+You can find a short demo file with some examples [here](http://page.math.tu-berlin.de/~hampe/files/atint_commands)
+
 * [[Coordinates: which ones, how many, when... |Coordinates]]
 * [[Creating a tropical cycle from scratch|Cycle_creation]]
 * [[Some examples of common operations|Examples]]
