@@ -6,7 +6,6 @@ Also note that these are all rather short overviews over various functionalities
 
 ## Getting started
 
-* [[A short demo|Demo]]
 * [[Coordinates: which ones, how many, when... |Coordinates]]
 * [[Creating a tropical cycle from scratch|Cycle_creation]]
 * [[Some examples of common operations|Examples]]
