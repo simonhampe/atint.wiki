@@ -1,3 +1,5 @@
+To get a feeling for what a-tint can do, you can look at a small demo file [here](http://page.math.tu-berlin.de/~hampe/files/atint_commands).
+
 ## User manual
 
 * [[Manual|User Manual]]
