@@ -1,6 +1,8 @@
 ## How to install the polymake extension a-tint 
 
-First, you'll need polymake installed on your computer, I recommend using the [perpetual beta](http://polymake.org/doku.php/perpetualbeta). Older versions may or may not work with a-tint.
+First, you'll need polymake installed on your computer.
+
+Currently, you need at least the [perpetual beta](http://polymake.org/doku.php/perpetualbeta). **Older versions will not work with a-tint.**
 For instructions and downloads see [this page](http://polymake.mathematik.tu-darmstadt.de/doku.php/download/start).
 
 Assuming you have successfully installed polymake, proceed as follows:
