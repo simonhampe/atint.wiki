@@ -31,3 +31,9 @@ In case, you want to use a different version of a-tint than the one that is incl
 ### Starting a-tint
 
 a-tint is part of polymake's application tropical. You can start polymake directly in tropical by typing 'polymake -Atropical' in your console.
+
+### If you can't install polymake, use Docker!
+In case you're using Windows, getting polymake to work is rather difficult, perhaps impossible. There might also be problems with newer versions of MacOS or your highly customized Linux kernel that you just don't have the time to figure out. In this case: Use [Docker](https://www.docker.com/)! This is essentially a lightweight virtual machine, which allows you to load so-called 'docker images' created by other people. Sebastian Gutsche has created [a great Docker image](https://hub.docker.com/r/sppcomputeralgebra/sppdocker/), which contains not only the latest polymake snapshot, but tons of other cool software as well - already installed! The only thing you have to do is install Docker - which is probably even easier than installing polymake.
+
+### If you can't install polymake, use polymake-in-a-box
+If you really just want to do a quick and small calculation and don't need to save,load or visualize anything, you can use [polymake in a box](http://polymake.org/doku.php/boxdoc). Remember to use polymake-beta, if you want a-tint!
