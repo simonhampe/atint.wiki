@@ -2,7 +2,8 @@
 
 ### With perpetual beta
 
-Currently, you need at least the [perpetual beta](http://polymake.org/doku.php/perpetualbeta) version of polymake. **Older versions will not work with a-tint.**
+Currently, you need at least version 2.15-beta3 of polymake. Using the latest release is recommended. 
+**Older versions will not work with a-tint.**
 For instructions and downloads see [this page](http://polymake.mathematik.tu-darmstadt.de/doku.php/download/start).
 
 The nice thing is that as of polymake-2.15-beta3, a-tint is already included as a bundled extension. I.e. **there is nothing more to do!**
