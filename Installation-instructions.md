@@ -20,7 +20,6 @@ In case, you want to use a different version of a-tint than the one that is incl
 #### Obtaining a-tint
 
 * Go to the [main page](https://github.com/simonhampe/atint) of the repository and make sure you have selected the master branch (That should, by default, be the case). On the right hand side, there is a button saying "Download zip". Click it. You should now be downloading a zip file called "atint-master.zip" or something similar. 
-* Alternatively, you can click on the "Releases" tab at the top and download an official (pre)release. This is often more stable, put possibly not quite as up to date.
 * Extract the zip file to whereever you like. If you want, you can rename the newly created "atint-master" directory to something snappier, e.g. "atint".
 
 #### Importing a-tint
